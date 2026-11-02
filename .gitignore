@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*
+*secret*
+id_rsa*
+id_ed25519*
+
+# Personal / account data
+/data/
+/exports/
+/originals/
+*.log
+project-logs/
+
+# OS / editors
+.DS_Store
+__pycache__/
+node_modules/
