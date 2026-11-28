@@ -43,13 +43,13 @@ Mislabel fixes: YouTube → Studio → Attributes → AI disclosure → No (exce
 
 - `docs/WORKFLOW.md` — the two-branch phone workflow (Branch A real + AI edit, Branch B fully AI-generated)
 - `docs/TOOLS.md` — verified free tool list with licences and last-update dates
-- `docs/ARCHITECTURE.md` — modular system design, free/proprietary split, secret hygiene
+- `docs/ARCHITECTURE.md` — modular system design, free-forever design, secret hygiene
 - `docs/EVOLUTION-LOOP.md` — the daily, human-gated self-evolution loop
 - `docs/RELIABILITY.md` — proven / partial / impossible ledger + the 99% accuracy assessment
 - `skill/SKILL.md` — the FrameHarbor OS skill (also installed globally for the owner)
 
 ## Status
 
-Private repository. Designed from day one to be packageable as a public product later: no secrets, no personal data, no account identifiers in this repo — ever. See `SECURITY.md`.
+FrameHarbor OS is free forever and will never be sold: no secrets, no personal data, no account identifiers in this repo — ever. See `SECURITY.md`.
 
 Research basis: verified platform documentation and tool repos, 2026-11-02. Every unverified claim is marked UNVERIFIED in the docs.

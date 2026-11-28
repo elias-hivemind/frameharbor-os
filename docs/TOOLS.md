@@ -6,8 +6,8 @@ Verified against each tool's own repo/docs on 2026-11-02. UNVERIFIED = could not
 
 | Tool | Where | Licence | Last update found | Notes |
 |---|---|---|---|---|
-| ExifTool | Desktop CLI | GPL / Perl Artistic | v13.59, 2026-05-27 | Gold-standard inspection (EXIF/GPS/IPTC/XMP/C2PA). Own caveat: removal "not guaranteed" complete. Phone wrappers UNVERIFIED — avoid. |
-| MAT2 | Desktop Linux | LGPLv3 | 0.14.0, Oct 2025 | Produces `file.cleaned.*`. Beta; own warning: no reliable way to detect all metadata. |
+| ExifTool | Desktop CLI | GPL / Perl Artistic | v13.62 dev, 2026-11-09; production 13.55 | Gold-standard inspection (EXIF/GPS/IPTC/XMP/C2PA). Own caveat: removal "not guaranteed" complete. Phone wrappers UNVERIFIED — avoid. |
+| MAT2 | Desktop Linux | LGPLv3 | 0.15.0, Aug 2026 | Produces `file.cleaned.*`. Beta; own warning: no reliable way to detect all metadata. |
 | FFmpeg / ffprobe | Desktop CLI | LGPL/GPL | 8.x current | Inspect + hygiene re-encode (no `-map_metadata` = most container metadata not copied). Does not touch pixel/waveform watermarks. |
 | EXIF Remove | **Android phone** (F-Droid) | GPLv3+ | v1.4.0 | JPEG/PNG/WebP + MP4/MOV/3GP, no re-encode. Closest phone match. Verify output with a second checker. |
 | Scrambled Exif | **Android phone** (F-Droid) | GPLv3 | v1.8.3 | Share-sheet EXIF strip, JPEG only. Own warning: "could fail — always double-check." |

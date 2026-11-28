@@ -42,3 +42,7 @@ ARCHIVE original untouched → INSPECT copy (Content Credentials Verify + ExifTo
 ## Self-evolution
 
 Daily loop (human-gated): collect label outcomes, appeal results, LUFS/TP metrics, checker snapshots, user issues, and dated platform-policy re-checks → propose tuning → promote only twice-proven fixes → golden-set regression check before any workflow change → never optimise toward avoiding required labels. Detail: repo docs/EVOLUTION-LOOP.md.
+
+## One Drop (owner order 2026-11-02)
+
+One owner upload → all platforms. Full spec: `docs/ONE-DROP.md` in the frameharbor-os package. Owner hands over one file and says "drop it": INSPECT → branch decision (content-based disclosure) → EXPORT master (-14 LUFS / -1 dBTP) → PACKAGE (one caption, per-platform variants, cover = frame from the video) → DISTRIBUTE natively in parallel with each platform's own AI-disclosure control set by hand → VERIFY on the public surface and report a compact scoreboard. Never substitute a crossposting app: they cannot set TikTok's AIGC toggle, YouTube's altered-content declaration, or Meta's AI label reliably, and they cost a subscription. Platform bans/notices stop that platform only and are reported in the platform's exact words.

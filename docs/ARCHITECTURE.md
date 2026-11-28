@@ -1,6 +1,6 @@
 # FrameHarbor OS — Architecture
 
-Designed in a **private repository from day one**, structured so the free workflow can later be packaged as a public product without a rewrite.
+Designed in a **private repository from day one**, structured so the free workflow can be released publicly as-is, without a rewrite. FrameHarbor OS is free forever and will never be sold.
 
 ## Modules (one job each, clear interfaces)
 
@@ -17,13 +17,13 @@ Designed in a **private repository from day one**, structured so the free workfl
 
 Interfaces are plain files/JSON between modules so each stage can be swapped (e.g. a different denoiser) without touching the rest.
 
-## Free tier vs proprietary layer
+## Free forever — no proprietary layer
 
-- **Free/open core (this repo):** the workflow, presets, inspection and loudness chain, disclosure decision tree, and logging schemas — all built on free tools (FFmpeg, ExifTool, MAT2, RNNoise, DeepFilterNet).
-- **Proprietary layer (later, separate, never required for the core to work):** hosted processing, team libraries of presets, analytics dashboards, managed updates when platform policies change. No core safety/compliance feature may ever be paywalled.
+- **Everything is the free/open core (this repo):** the workflow, presets, inspection and loudness chain, disclosure decision tree, and logging schemas — all built on free tools (FFmpeg, ExifTool, MAT2, RNNoise, DeepFilterNet).
+- **There is no proprietary layer** — no hosted tier, no team tier, no paid add-on, now or later. Nothing in FrameHarbor OS is paywalled, and no feature ever will be.
 
 ## Packaging path
 
 1. Private repo, clean history, placeholder-only examples (now).
 2. Internal use + evolution loop data (next).
-3. Public release = flip visibility only after a full-repo secret/personal-data audit (SECURITY.md checklist) and a licence decision.
+3. Public release = flip visibility only after a full-repo secret/personal-data audit (SECURITY.md checklist). Licence is decided: MIT (see LICENSE).
