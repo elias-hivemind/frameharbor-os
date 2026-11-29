@@ -2,6 +2,8 @@
 
 A legitimate, free, phone-friendly workflow for publishing AI-assisted video and audio to TikTok, Facebook, Instagram, and YouTube **without being wrongly flagged** — and with correct disclosure when content is fully AI-generated.
 
+▶ Watch the explainer: https://www.youtube.com/watch?v=jHoxa-a5PpE
+
 ## The honest bottom line
 
 Guaranteed non-detection does not exist. Platforms layer at least four independent signals — C2PA / Content Credentials metadata, IPTC metadata, invisible watermarks (e.g. Google SynthID, TikTok's own watermark), creator self-disclosure, and internal classifier models. Removing one signal leaves the others, TikTok auto-labels cannot be removed after posting, and YouTube C2PA labels cannot be adjusted.
